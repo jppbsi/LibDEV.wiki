@@ -1,0 +1,33 @@
+In this package, we have the following techniques:
+
+##### Restricted Boltzmann Machines
+* Standard RBMs
+* Gaussian RBMs
+* Dropout RBMs
+* Dropout Gaussian RBMs
+* Dropconnect RBMs
+* Discriminative RBMs
+* Dropout Discriminative RBMs
+* Gaussian Discriminative RBMs
+* Dropout Gaussian Discriminative RBMs
+
+##### Deep Boltzmann Machines
+* Standard DBMs
+
+##### Deep Belief Networks
+* Standard DBNs
+* Dropout DBNs
+* Dropconnect DBNs
+
+##### Optimum-Path Forest
+* OPF clustering with optimization
+* OPF-knn with optimization
+
+##### Feature Selection
+* Feature Selection with OPF classification
+
+##### Linear Regression
+* Standard Linear Regression
+
+##### Logistic Regression
+* Standard Logistic Regression
