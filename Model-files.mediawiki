@@ -1,0 +1,20 @@
+LibDEV's model files can be seen as a mix of LibDEEP and LibOPT-plus model files.
+
+The main content of the model files are taken from <a href=https://github.com/jppbsi/LibOPT-plus/wiki/Model-files>LibOPT-plus ones</a>. Also, the decision variables are taken from <a href=https://github.com/jppbsi/LibDEEP/wiki/Model-files>LibDEEP ones</a>.
+
+Suppose we have the following model file as an example. Note that we will be using PSO as the optimization algorithm and RBM as the technique to be optimized.
+
+<ol>
+'''Restricted Boltzmann Machines (RBM) with Particle Swarm Optimization (PSO)'''
+<source lang="c" line>
+5 4 10 #<n_particles> <dimension> <max_iterations>
+1.7 1.7 #<c1> <c2>
+0.7 0.0 0.0 #<w> <w_min> <w_max>
+5 100 #<LB> <UB> number of hidden units
+0.01 0.1 #<LB> <UB> learning rate
+0.0002 0.002 #<LB> <UB> weight decay
+0.05 0.5 #<LB> <UB> momentum
+</source>
+</ol>
+
+That is it. After setting this model, you are ready to go! Nevertheless, we have already included all the possible model files in our <b>examples/</b> directory. This tutorial is just to give a hint of where they came from.
