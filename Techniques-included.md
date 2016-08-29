@@ -31,3 +31,5 @@ In this package, we have the following techniques:
 
 ##### Logistic Regression
 * Standard Logistic Regression
+
+All references and further information can be found at: https://github.com/jppbsi/LibOPF/wiki and https://github.com/jppbsi/LibDEEP/wiki
