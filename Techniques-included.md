@@ -22,6 +22,7 @@ In this package, we have the following techniques:
 ##### Optimum-Path Forest
 * OPF clustering with optimization
 * OPF-knn with optimization
+* OPF pruning with optimization
 
 ##### Feature Selection
 * Feature Selection with OPF classification
