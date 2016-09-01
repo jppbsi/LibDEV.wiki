@@ -19,6 +19,9 @@ In this package, we have the following techniques:
 * Dropout DBNs
 * Dropconnect DBNs
 
+##### Enhanced Probabilistic Neural Networks
+* EPNN with OPF classification and optimization
+
 ##### Optimum-Path Forest
 * OPF clustering with optimization
 * OPF-knn with optimization
