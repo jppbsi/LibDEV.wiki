@@ -10,5 +10,6 @@ In this package, we have the following optimization algorithms:
 * Black Hole Algorithm
 * Migrating Birds Optimization
 * Geometric Semantic Genetic Programming
+* Artificial Bee Colony
 
 All references and further information can be found at: https://github.com/jppbsi/LibOPT-plus/wiki
