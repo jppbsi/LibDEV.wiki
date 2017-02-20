@@ -31,6 +31,7 @@ In this package, we have the following techniques:
 * OPF pruning with optimization
 
 ##### Feature Selection
+* Combinatorial OPF
 * Feature Selection with OPF classification
 * Feature Selection with Hamming distance
 
