@@ -12,5 +12,8 @@ In this package, we have the following optimization algorithms:
 * Geometric Semantic Genetic Programming
 * Artificial Bee Colony
 * Water Cycle Algorithm
+* Harmony Search
+* Improved Harmony Search
+* Parameter-setting-free Harmony Search
 
 All references and further information can be found at: https://github.com/jppbsi/LibOPT-plus/wiki
