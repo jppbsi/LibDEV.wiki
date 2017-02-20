@@ -2,6 +2,7 @@ In this package, we have the following techniques:
 
 ##### Restricted Boltzmann Machines
 * Standard RBMs
+* Tensor RBMs
 * Gaussian RBMs
 * Dropout RBMs
 * Dropout Gaussian RBMs
@@ -13,6 +14,7 @@ In this package, we have the following techniques:
 
 ##### Deep Boltzmann Machines
 * Standard DBMs
+* Tensor DBMs
 * Dropout DBMs
 
 ##### Deep Belief Networks
@@ -30,6 +32,7 @@ In this package, we have the following techniques:
 
 ##### Feature Selection
 * Feature Selection with OPF classification
+* Feature Selection with Hamming distance
 
 ##### Linear Regression
 * Standard Linear Regression
