@@ -16,6 +16,7 @@ In this package, we have the following techniques:
 * Standard DBMs
 * Tensor DBMs
 * Dropout DBMs
+* Dropconnect DBMs
 
 ##### Deep Belief Networks
 * Standard DBNs
