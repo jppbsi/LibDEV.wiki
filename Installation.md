@@ -4,7 +4,7 @@ LibDEV can be easily installed in Unix-based systems by just following these ste
 
  * Install LibDEEP Library at https://github.com/jppbsi/LibDEEP. Type <code>cd LibDEEP</code>, and then type <code>make</code> to build it. 
 
- * Install LibOPT-plus Library at https://github.com/jppbsi/LibOPT-plus. Type <code>cd LibOPT-plus</code>, and then type <code>make</code> to build it. 
+ * Install LibOPT Library at https://github.com/jppbsi/LibOPT. Type <code>cd LibOPT</code>, and then type <code>make</code> to build it. 
 
  * Now, simply <code>git clone</code> this project. The system will create a directory named **LibDEV**. Type <code>cd LibDEV</code>, and then type <code>make</code> to build it.
 
