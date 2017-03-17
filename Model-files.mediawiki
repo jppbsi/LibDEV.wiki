@@ -1,6 +1,6 @@
-LibDEV's model files can be seen as a mix of LibDEEP and LibOPT-plus model files.
+LibDEV's model files can be seen as a mix of LibDEEP and LibOPT model files.
 
-The main content of the model files are taken from <a href=https://github.com/jppbsi/LibOPT-plus/wiki/Model-files>LibOPT-plus ones</a>. Also, the decision variables are taken from <a href=https://github.com/jppbsi/LibDEEP/wiki/Model-files>LibDEEP ones</a>.
+The main content of the model files are taken from <a href=https://github.com/jppbsi/LibOPT/wiki/Model-files>LibOPT ones</a>. Also, the decision variables are taken from <a href=https://github.com/jppbsi/LibDEEP/wiki/Model-files>LibDEEP ones</a>.
 
 Suppose we have the following model file as an example. Note that we will be using PSO as the optimization algorithm and RBM as the technique to be optimized.
 
