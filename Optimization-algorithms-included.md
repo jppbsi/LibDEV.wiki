@@ -16,4 +16,4 @@ In this package, we have the following optimization algorithms:
 * Improved Harmony Search
 * Parameter-setting-free Harmony Search
 
-All references and further information can be found at: https://github.com/jppbsi/LibOPT-plus/wiki
+All references and further information can be found at: https://github.com/jppbsi/LibOPT/wiki
